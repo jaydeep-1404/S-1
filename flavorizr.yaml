@@ -1,0 +1,25 @@
+app:
+  android:
+    flavorDimensions: "role"
+  ios:
+    targets:
+      Runner: "role"
+flavors:
+  customer:
+    app:
+      name: "Trip Mate Customer"
+      bundleId: "com.tripmate.customer"
+      ios:
+        bundleId: "com.tripmate.customer"
+      android:
+        applicationId: "com.tripmate.customer"
+      icon: "assets/appIcon/customer/img.png"
+  agent:
+    app:
+      name: "Trip Mate Agent"
+      bundleId: "com.tripmate.agent"
+      ios:
+        bundleId: "com.tripmate.agent"
+      android:
+        applicationId: "com.tripmate.agent"
+      icon: "assets/appIcon/agent/img.png"
